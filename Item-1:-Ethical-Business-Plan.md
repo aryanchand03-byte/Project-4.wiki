@@ -207,4 +207,7 @@ These safeguards align with principles from the ACM Code of Ethics and NIST AI R
 
 ---
 
-
+### References  
+[1] U.S. Consumer Product Safety Commission – Fitbit recall and penalty documentation.  
+[2] Xiaomi Mi Band 2 environmental tolerance study (temperature testing).
+```
