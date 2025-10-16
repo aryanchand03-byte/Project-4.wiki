@@ -44,18 +44,18 @@ This OKR milestone means the startup aims to have a large portion of its target 
 
 #### The Relationship Among Stakeholders  
 Customers adopt the product and provide feedback, which informs the startup’s development and marketing strategies.  
-The health care providers use the product data as part of their diagnostic and treatment processes.  
+The healthcare providers use the product data as part of their diagnostic and treatment processes.  
 Manufacturers support the quality and availability of the product devices.  
 Payers see value in supporting a product that improves patient outcomes and reduces healthcare costs.  
 Regulatory bodies oversee compliance to ensure safety and privacy, directly affecting customer trust and usage.  
 
 #### How This OKR Affects Stakeholders  
 - Customers benefit from improved health monitoring and personalized care.  
-- Health care providers gain tools for better patient management.  
+- Healthcare providers gain tools for better patient management.  
 - Manufacturers have steady demand tied to user adoption.  
 - Payers may realize cost savings and better health outcomes.  
 
-The startup measures the progress via active user metrics, engagement rates, feedback scores, and retention data regularly within the first year.  
+The startup measures progress via active user metrics, engagement rates, feedback scores, and retention data regularly within the first year.  
 
 #### 2: Metric(s) with Experimentation  
 To measure the success of VitalTech, we will focus on several key metrics:  
@@ -208,6 +208,12 @@ These safeguards align with principles from the ACM Code of Ethics and NIST AI R
 ---
 
 ### References  
+
 [1] U.S. Consumer Product Safety Commission – Fitbit recall and penalty documentation.  
-[2] Xiaomi Mi Band 2 environmental tolerance study (temperature testing).
+[2] Xiaomi Mi Band 2 environmental tolerance study (temperature testing).  
+[3] Federal Trade Commission. 2019. *FTC Grants Final Approval to Settlement with Former Cambridge Analytica CEO, App Developer over Allegations they Deceived Consumers over Collection of Facebook Data.* FTC Press Release. [https://www.ftc.gov/news-events/news/press-releases/2019/12/ftc-grants-final-approval-settlement-former-cambridge-analytica-ceo-app-developer-over-allegations](https://www.ftc.gov/news-events/news/press-releases/2019/12/ftc-grants-final-approval-settlement-former-cambridge-analytica-ceo-app-developer-over-allegations)  
+[4] C. Petrini. 2011. *Ethical issues in videorecording patients lacking capacity to consent.* SciELO Public Health, vol. 47, no. 3, pp. 247–252. DOI: [https://doi.org/10.1590/S0102-311X2011000300006](https://doi.org/10.1590/S0102-311X2011000300006)  
+[5] Federal Trade Commission. 2021. *FTC Finalizes Order Against Flo Health for Misleading Users About the Disclosure of Their Health Data.* Retrieved from [https://www.ftc.gov](https://www.ftc.gov)  
+[6] ACM. 2018. *Code of Ethics and Professional Conduct.* Association for Computing Machinery. Retrieved from [https://www.acm.org/code-of-ethics](https://www.acm.org/code-of-ethics)  
+[7] National Institute of Standards and Technology (NIST). 2023. *AI Risk Management Framework (AI RMF 1.0).* NIST.  
 ```
