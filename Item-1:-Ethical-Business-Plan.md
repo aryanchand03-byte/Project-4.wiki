@@ -26,3 +26,140 @@ VitalTech’s strategic and development roadmap is guided by essential questions
 - How can we continuously innovate balancing advanced AI performance with energy-efficient and portable hardware design?
 
 These guiding questions ensure every decision we make reinforces patient trust, promotes preventative care, and aligns with ethical AI development.
+
+# 1.C. Strategy with Ethical Impacts and Ethical Safeguards
+
+## OKR 1
+
+### 1. One Objective and Key Result (OKR)
+**Objective:** Achieve widespread user adoption and sustained engagement within the first year by providing a seamless, secure, and personalized healthcare monitoring experience.  
+
+This OKR milestone means the startup aims to have a large portion of its target customer base actively using and engaging with its product within the first 12 months after launch.
+
+### Stakeholders in this OKR
+- **Customers (Primary Users):** Target demographic using the product.  
+- **Healthcare Providers:** Rely on product data to improve patient outcomes.  
+- **Device Manufacturers:** Responsible for producing quality hardware.  
+- **Payers (Insurance Companies, Governments):** Concerned with product effectiveness in reducing healthcare costs.  
+- **Regulatory Bodies and Government Agencies:** Ensure compliance with health and safety standards.  
+
+### The Relationship Among Stakeholders
+- Customers adopt the product and provide feedback.  
+- Healthcare providers use the product data for treatment decisions.  
+- Manufacturers ensure device quality and availability.  
+- Payers support a product that improves outcomes and reduces costs.  
+- Regulatory bodies oversee compliance and privacy.
+
+### How This OKR Affects Stakeholders
+- **Customers:** Improved health monitoring and personalized care.  
+- **Healthcare Providers:** Better patient management tools.  
+- **Manufacturers:** Steady demand from user adoption.  
+- **Payers:** Potential cost savings and better health outcomes.  
+
+### Metrics with Experimentation
+**Primary Metrics:**  
+- Patient Adoption Rate  
+- Provider Engagement Rate  
+- System Uptime  
+- User Satisfaction  
+
+**Experiments:**  
+- Adoption experiment with pilot patient subgroup.  
+- Provider engagement study via feedback sessions.  
+- Satisfaction surveys with statistical analysis for demographic disparities.
+
+### Ethical Impacts / Issues
+**Potential issues:** Privacy risks, patient autonomy, overreliance on technology.  
+**Case reference:** Cambridge Analytica scandal demonstrates risks of data misuse.  
+
+| Stakeholder           | Financial Risk | Privacy Risk | Conflicting Interest Risk |
+|-----------------------|----------------|--------------|--------------------------|
+| Patients              | Medium         | High         | Low                      |
+| Healthcare Providers  | Low            | Medium       | Medium                   |
+| Payers                | High           | Low          | Medium                   |
+| Regulatory Bodies     | None           | High         | Low                      |
+
+**Analysis:**  
+- **Patients:** Financial risk from device costs, high privacy risk due to data collection.  
+- **Providers:** Medium privacy risk, medium conflicting interests.  
+- **Payers:** High financial risk, medium conflicts.  
+- **Regulators:** High privacy risk to monitor.
+
+### Ethical Safeguards
+- **Voluntary and Informed Consent**: Clear opt-in/out protocols.  
+- **Data Encryption and Anonymization**: Encrypted channels and secure storage.  
+- **Role-Based Access Controls**: Data access based on roles, with audit logs.  
+- **Inclusive Support and Education**: Tailored guidance for all demographics.
+
+---
+
+## OKR 2
+
+### 1. Objective and Key Result (OKR)
+**Objective:** Achieve all-day battery life on the smartwatch without recharging.  
+
+**Key Result:** Optimize energy with lithium-ion/lithium-poly hybrid, 200–400 mAh capacity, and power-efficient OS. Conduct real-world testing for 20–24 hours battery life.
+
+### Metrics with Experimentation
+- Battery capacity: 200–400 mAh  
+- OS power efficiency  
+- Real-world testing performance
+
+### Ethical Impacts / Issues
+
+| Stakeholder | Financial Risk | Privacy Risk | Conflicting Interest Risk |
+|------------|----------------|-------------|--------------------------|
+| Customer   | High           | Low         | Mid                      |
+| Company    | High           | Low         | Mid                      |
+
+**Analysis:**  
+- **Customer:** Risk of battery overheating, burns (similar to Fitbit incidents).  
+- **Company:** Risk from recalls, fines, and lawsuits.
+
+### Ethical Safeguards
+- Wrap battery with cooling components.  
+- Conduct extensive upper/lower limit testing (similar to Xiaomi Mi Band 2).  
+- Adjust OS to operate within safe limits.
+
+---
+
+## OKR 3
+
+### 1. Objective and Key Result (OKR)
+**Objective:** Enhance patient trust and adoption of AI-powered healthcare platform.  
+**Key Result:** Achieve ≥85% patient satisfaction rate via surveys on trust, AI accuracy, and ease of use.
+
+### Stakeholders and Relationships
+- Patients: Depend on accurate insights.  
+- Healthcare Providers: Use predictive alerts.  
+- Payers/Insurance: Interested in cost reduction.  
+- Company: Ensures algorithm accuracy and data protection.  
+- Regulatory Bodies (HIPAA/GDPR): Ensure compliance.
+
+### Metrics with Experimentation
+- **Patient Satisfaction Survey:** 1–10 rating, success ≥85%, sample of 500 users.  
+- **Usability Testing:** 50 participants, 90%+ task completion without assistance.  
+- **Data Security Audit:** Monitor breaches (target 0), evaluate user awareness.
+
+### Ethical Impacts / Issues
+
+| Stakeholder | Financial Risk | Privacy Risk | Conflicting Interest | Violation of Rights |
+|------------|----------------|-------------|-------------------|------------------|
+| Patient    | Low            | High        | Mid               | High             |
+| Provider   | Mid            | Mid         | Mid               | Low              |
+| Company    | High           | Low         | Mid               | Low              |
+| Insurer    | Mid            | Mid         | High              | Mid              |
+
+**Analysis:**  
+- Patients: High privacy risk.  
+- Providers: Medium privacy and financial risk.  
+- Company: High financial risk from lawsuits/fines.  
+- Insurers: Conflicting interest if premiums are adjusted unfairly.
+
+**Case Reference:** FTC v. Flo Health (2021) – data shared without consent.
+
+### Ethical Safeguards
+- **Privacy-by-Design:** AES-256 encryption, PII separation, third-party audits.  
+- **Ethics & Compliance Committee:** Reviews features, publishes transparency reports.  
+- **Bias Auditing & Inclusive Data:** Diverse datasets, measure accuracy parity.  
+- **User Control & Transparency:** Dashboard to view/delete data, visual monitoring indicators.
