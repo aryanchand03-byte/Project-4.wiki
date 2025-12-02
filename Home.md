@@ -6,3 +6,6 @@ Welcome to the Project-4 wiki!
 
 
 [Item 2: Cultural policy ](https://github.com/aryanchand03-byte/Project-4/wiki/Item-2:-Cultural-Policy)
+
+
+[Item 3: Ethics policy ](https://github.com/aryanchand03-byte/Project-4/wiki/Item-3:-Ethics-Policy)
